@@ -1,6 +1,6 @@
-60bfb2d2ebee1ae9639e41a6955a38d67ee3452832b740e3c39ed59138fa0df2 SOURCES/mingw-qemu-ga-win-110.2.3-2.el10.src.rpm
-c20adfb46f64b7319dd268bb305f3664375ea71685a5f97f329344465bc57a2b SOURCES/qemu-ga-win-110.2.3-2.el10.noarch.rpm
-140000d1d8e72c36bc8b7cff9cfcc2529076f8a509729a560e1ffcdcaf557ec3 SOURCES/virtio-win-1.9.62-bin-for-rpm.tar.gz
-891727542540d6a3768baf9526c7ad4a249d3b17524d29c8d552c99ee090e651 SOURCES/virtio-win-gt-x64.msi
-c56f7f3aeabcf50148e19310d5bb19cb9325e0d407649e073b9b93aca750766a SOURCES/virtio-win-guest-tools.exe
+4ca156cdca0bd5c2baeba02b2d5a6d9c5876d92f54e3397fb8b96ffe9df0c652 SOURCES/mingw-qemu-ga-win-110.2.4-1.el10.src.rpm
+8e5c01fb72c3d13c1411f37e3c974022b062d2e1bee0758193f9bfe3b4368c36 SOURCES/qemu-ga-win-110.2.4-1.el10.noarch.rpm
+82810276f9173092a5fffc6b2fb19951ef9c335c90c10d40b76438a91f8accca SOURCES/virtio-win-1.9.63-bin-for-rpm.tar.gz
+e63cf9baa61d64c254a3456371102ac4f0d7cd69c91d35449a5ace23712f19af SOURCES/virtio-win-gt-x64.msi
+279a931c6531ceed0b8b27a18f5aa38d91d628ea05a7f5dbb366f1eeedeededf SOURCES/virtio-win-guest-tools.exe
 0d8ad2d49237a2ea9f17667e6a67b9dd81c6f8a5951ebee9d48039448b8dd61f SOURCES/winfsp-2.0.23075-sources.zip
